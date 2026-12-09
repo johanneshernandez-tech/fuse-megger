@@ -1,0 +1,17 @@
+{
+  "name": "FUSE · Ensayos de aislamiento MIT1525",
+  "short_name": "FUSE Megger",
+  "description": "Registro de pruebas de resistencia de aislamiento de cables con Megger MIT1525 e informes para el cliente.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2d2d2d",
+  "theme_color": "#2d2d2d",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
