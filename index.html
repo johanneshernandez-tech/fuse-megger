@@ -604,7 +604,7 @@ $('#nuadd').onclick=async()=>{const em=$('#nue').value.trim().toLowerCase();if(!
 $('#ul').addEventListener('click',async e=>{const b=e.target.closest('button[data-e]');if(!b)return;const {error}=await sb.from('permitidos').delete().eq('email',b.dataset.e);if(error)toast('No se pudo quitar');drawUsr()});
 
 // ---------- Sesión ----------
-function showLogin(noAccess){document.body.classList.add('out');for(const v of['nuevo','historial','informe','cliente'])$('#v-'+v).hidden=true;$('#v-login').hidden=false;$('#lf').hidden=!!noAccess;$('#lno').hidden=!noAccess;$('#st').textContent=''}
+function showLogin(noAccess){document.body.classList.add('out');lm('');for(const v of['nuevo','historial','informe','cliente'])$('#v-'+v).hidden=true;$('#v-login').hidden=false;$('#lf').hidden=!!noAccess;$('#lno').hidden=!noAccess;$('#st').textContent=''}
 async function onSession(s){
  if(!s){me=null;showLogin(false);return}
  const em=(s.user.email||'').toLowerCase();if(me&&me.email===em)return;
