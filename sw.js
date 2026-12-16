@@ -1,5 +1,5 @@
-const V='fuse-v1';
-const SHELL=['./','index.html','manifest.webmanifest','lib/supabase.js','lib/pdfmake.min.js','lib/vfs_fonts.js','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','favicon.png'];
+const V='fuse-v2';
+const SHELL=['./','index.html','manifest.webmanifest','lib/supabase.js','lib/pdfmake.min.js','lib/vfs_fonts.js','lib/fluke.mjs','lib/hyparquet.mjs','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','favicon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
